@@ -1,0 +1,6 @@
+KMeans_Cluster,Income_Mean,Income_Std,Income_Min,Income_Max,Spending_Mean,Spending_Std,Spending_Min,Spending_Max,Age_Mean,Gender_Mode,Count
+0,62.27,9.49,46,82,51.85,10.52,29.0,77.0,43.21,Female,48
+1,107.22,19.24,71,136,82.68,10.64,60.0,97.0,42.72,Male,50
+2,104.69,19.5,72,136,18.35,11.35,1.0,39.0,45.69,Male,49
+3,30.9,8.5,15,44,82.06,11.93,60.0,99.0,41.97,Female,31
+4,31.32,8.89,15,44,21.55,12.39,1.0,38.0,51.41,Female,22

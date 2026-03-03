@@ -1,0 +1,24 @@
+# Customer Segmentation Project Requirements
+
+## Core Dependencies
+pandas>=1.5.0
+numpy>=1.23.0
+scikit-learn>=1.2.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+## Optional for Advanced Visualizations
+plotly>=5.14.0
+jupyter>=1.0.0
+notebook>=6.5.0
+
+## For Web App (Optional Bonus)
+streamlit>=1.25.0
+flask>=2.3.0
+
+## For 3D Visualizations
+mpl_toolkits  # Comes with matplotlib
+
+## Installation
+# pip install -r requirements_complete.txt
+# For basic functionality: pip install pandas numpy scikit-learn matplotlib seaborn

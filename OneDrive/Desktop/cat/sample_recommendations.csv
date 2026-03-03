@@ -1,0 +1,11 @@
+customer_id,segment,income,spending_score,recommendations
+1,Average Income - Moderate Spenders,68,44.0,"['Mid-range Smartphones', 'Home Appliances', 'Clothing Brands', 'Movie Tickets', 'Restaurant Vouchers']"
+2,Low Income - High Spenders,22,89.0,"['Budget Fashion', 'Entertainment Subscriptions', 'Fast Food Coupons', 'Mobile Gaming Credits', 'Streaming Services']"
+3,Low Income - Low Spenders,41,5.0,"['Discount Groceries', 'Basic Essentials', 'Public Transport Passes', 'Utility Bill Assistance', 'Community Services']"
+4,Low Income - High Spenders,41,85.0,"['Budget Fashion', 'Entertainment Subscriptions', 'Fast Food Coupons', 'Mobile Gaming Credits', 'Streaming Services']"
+5,High Income - Low Spenders,112,21.0,"['Investment Services', 'Financial Planning', 'Home Office Equipment', 'Educational Courses', 'Health Insurance Plans']"
+6,Low Income - High Spenders,35,92.0,"['Budget Fashion', 'Entertainment Subscriptions', 'Fast Food Coupons', 'Mobile Gaming Credits', 'Streaming Services']"
+7,Low Income - High Spenders,44,96.0,"['Budget Fashion', 'Entertainment Subscriptions', 'Fast Food Coupons', 'Mobile Gaming Credits', 'Streaming Services']"
+8,High Income - High Spenders,111,69.0,"['Luxury Watches', 'Designer Handbags', 'High-end Electronics', 'Premium Travel Packages', 'Fine Dining Experiences']"
+9,Low Income - Low Spenders,42,36.0,"['Discount Groceries', 'Basic Essentials', 'Public Transport Passes', 'Utility Bill Assistance', 'Community Services']"
+10,High Income - High Spenders,125,90.0,"['Luxury Watches', 'Designer Handbags', 'High-end Electronics', 'Premium Travel Packages', 'Fine Dining Experiences']"
